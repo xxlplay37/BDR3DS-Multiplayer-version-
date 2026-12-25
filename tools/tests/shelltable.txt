@@ -1,0 +1,23 @@
+wait 1.5
+press select
+until play 40
+press right
+wait 0.3
+press a
+until shoot 8
+press a
+wait 7.5
+give set:shellLight=0
+wait 0.05
+shot o1
+give set:shellLight=2
+wait 0.05
+shot n1
+wait 0.4
+give set:shellLight=0
+wait 0.05
+shot o2
+give set:shellLight=2
+wait 0.05
+shot n2
+wait 0.4

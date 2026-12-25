@@ -1,0 +1,25 @@
+wait 1.5
+press select
+until play 40
+give inverter
+wait 1.5
+press left
+wait 0.3
+press a
+wait 0.3
+shot i1
+wait 0.35
+shot i2
+wait 0.35
+shot i3
+wait 0.35
+shot i4
+wait 0.35
+shot i5
+wait 0.35
+shot i6
+wait 0.35
+shot i7
+wait 0.35
+shot i8
+wait 0.35

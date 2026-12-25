@@ -1,0 +1,9 @@
+wait 1.5
+press select
+until play 40
+give heaven
+wait 6
+shot f0
+wait 6.5
+shot f1
+quit

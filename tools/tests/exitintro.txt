@@ -1,0 +1,54 @@
+# a full intro to the table, hold START back to the menu, then the intro again: compare the two runs
+speed 3
+wait 1.5
+tap 160 66
+until door 20
+shot a1_door
+press a
+until door 20
+shot a2_lobby
+press a
+until waiver 30
+wait 1.5
+shot a3_waiver
+press a
+until machine 20
+wait 3
+tap 203 67
+wait 0.8
+tap 223 67
+wait 0.8
+tap 223 170
+wait 0.8
+tap 237 92
+until play 60
+wait 1
+shot a4_table
+hold start 8
+until title 20
+wait 4.5
+shot b0_title
+tap 160 66
+until door 20
+shot b1_door
+press a
+until door 20
+shot b2_lobby
+press a
+until waiver 30
+wait 1.5
+shot b3_waiver
+press a
+until machine 20
+wait 3
+shot b4_machine
+tap 203 67
+wait 0.8
+tap 223 67
+wait 0.8
+tap 223 170
+wait 0.8
+tap 237 92
+until play 60
+wait 1
+shot b5_table

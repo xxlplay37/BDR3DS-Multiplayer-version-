@@ -1,0 +1,14 @@
+speed 2
+wait 1.5
+press select
+until play 40
+press l+r
+wait 15
+speed 0.02
+shot b0
+give set:posterize=0
+wait 0.004
+shot b1
+give set:grading=0
+wait 0.004
+shot b2

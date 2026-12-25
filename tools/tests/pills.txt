@@ -1,0 +1,24 @@
+until title 40
+wait 2
+press a
+until door 30
+wait 0.5
+shot p1
+press right
+wait 0.3
+shot p2
+press a
+wait 1.2
+shot p3
+until pills 10
+wait 0.6
+shot p4
+press left
+wait 0.3
+shot p5
+press a
+wait 1
+shot p6
+until door 10
+wait 0.8
+shot p7

@@ -1,0 +1,5 @@
+wait 1.5
+press select
+wait 10.6
+wait 0.5
+shot f01

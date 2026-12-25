@@ -1,0 +1,30 @@
+until title 30
+wait 4.5
+press down
+wait 0.3
+press a
+wait 0.5
+shot o1
+press a
+wait 0.5
+shot o2
+press a
+wait 0.3
+press down
+wait 0.2
+press down
+wait 0.4
+shot o3
+press b
+wait 0.3
+press down
+wait 0.2
+press a
+wait 0.5
+shot o4
+press down
+wait 0.2
+press right
+wait 0.4
+shot o5
+quit

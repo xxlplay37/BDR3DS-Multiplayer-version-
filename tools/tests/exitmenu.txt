@@ -1,0 +1,17 @@
+# hold START: HOLD 'START' TO EXIT fades in, 2 s held goes back to the title; a new game starts clean
+wait 1.5
+press select
+until play 40
+wait 1
+press start
+wait 0.3
+shot x1_label
+hold start 2.6
+until title 20
+wait 4.5
+shot x2_title
+press a
+wait 1
+press a
+wait 25
+shot x3_again

@@ -1,0 +1,6 @@
+wait 1.5
+press select
+until play 40
+give die
+wait 30
+shot v1

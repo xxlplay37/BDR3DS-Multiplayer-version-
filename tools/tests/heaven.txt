@@ -1,0 +1,31 @@
+wait 1.5
+press select
+until play 40
+give heaven
+wait 3
+shot h1
+wait 6
+shot h2
+until heavendoor 20
+shot h3
+press a
+wait 2
+shot h4
+wait 8
+shot h5
+wait 4.5
+shot h6
+until heaven 10
+wait 3
+shot h7
+press down
+wait 0.4
+shot h8
+press up
+press a
+wait 2
+shot h9
+wait 4
+shot i1
+wait 6
+shot i2

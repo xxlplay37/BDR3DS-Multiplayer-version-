@@ -1,0 +1,17 @@
+wait 1.5
+press select
+until play 40
+give handsaw
+wait 1.5
+press left
+wait 0.3
+press a
+until play 15
+press right
+press a
+until shoot 5
+press a
+wait 6
+shot r1
+wait 2
+shot r2

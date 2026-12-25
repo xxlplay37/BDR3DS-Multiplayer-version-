@@ -1,0 +1,24 @@
+wait 1.5
+press select
+until play 40
+wait 6
+give handsaw
+give beer
+give @cigarettes
+give @magnifying_glass
+wait 1
+shot r0
+give die
+wait 20
+shot r1
+until door 10
+shot r2
+press a
+wait 6
+press a
+until play 40
+shot r3
+wait 3
+shot r4
+wait 4
+shot r5

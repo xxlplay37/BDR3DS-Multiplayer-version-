@@ -1,0 +1,23 @@
+speed 2
+wait 1.5
+press select
+until play 40
+shot 00_shells
+give die
+wait 2.3
+shot 01_defib
+wait 1
+shot 02_revive
+wait 2
+shot 03_lucky
+wait 4
+shot 04_getup
+wait 4.5
+shot 05_fade
+until door 10
+shot 06_door
+press a
+wait 6
+press a
+until play 40
+shot 07_back

@@ -1,0 +1,27 @@
+wait 1.5
+press select
+until play 40
+give final
+wait 30
+until play 40
+give wire
+press left
+wait 0.3
+press a
+wait 9
+shot c1
+wait 0.5
+shot c2
+wait 0.5
+shot c3
+wait 0.5
+shot c4
+wait 0.5
+shot c5
+wait 0.5
+shot c6
+wait 0.5
+shot c7
+wait 0.5
+shot c8
+wait 0.5

@@ -1,0 +1,15 @@
+wait 1.5
+press select
+wait 11
+give set:capBias=0
+wait 0.05
+shot b0
+give set:capBias=0.002
+wait 0.05
+shot b0.002
+give set:capBias=0.005
+wait 0.05
+shot b0.005
+give set:capBias=0.01
+wait 0.05
+shot b0.01

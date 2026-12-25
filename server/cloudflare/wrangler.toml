@@ -1,0 +1,13 @@
+name = "br3ds-relay"
+main = "worker.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+[[durable_objects.bindings]]
+name = "RELAY"
+class_name = "Relay"
+
+# The free plan only has this kind; nothing is ever stored in it.
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Relay"]

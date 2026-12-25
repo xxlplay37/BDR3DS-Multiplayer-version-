@@ -1,0 +1,17 @@
+# the two door kicks, watching the stream underrun counter (dev line "u")
+wait 1.5
+tap 160 66
+until door 20
+shot 01_before
+press a
+wait 1
+shot 02_kick
+wait 1.5
+shot 03_walk
+until door 20
+shot 04_lobby
+press a
+wait 3
+shot 05_backroom
+wait 3
+shot 06_table

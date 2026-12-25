@@ -1,0 +1,8 @@
+wait 1.5
+press select
+wait 3.2
+speed 0.02
+shot g0
+give set:posterize=1
+wait 0.004
+shot g1

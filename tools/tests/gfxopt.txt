@@ -1,0 +1,17 @@
+until title 30
+wait 4.5
+press down
+wait 0.3
+press a
+wait 0.5
+press down
+wait 0.3
+press a
+wait 0.5
+press down
+wait 0.2
+press down
+wait 0.2
+press down
+wait 0.4
+shot g1

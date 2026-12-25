@@ -1,0 +1,131 @@
+wait 1.5
+press select
+until play 40
+until play 40
+give use:handcuffs
+wait 6
+until play 20
+give use:beer
+wait 5
+until play 20
+press right
+wait 0.2
+press a
+until shoot 8
+wait 0.5
+press a
+wait 12
+shot s1
+until play 40
+give use:handcuffs
+wait 6
+until play 20
+give use:magnifying_glass
+wait 5
+until play 20
+press right
+wait 0.2
+press a
+until shoot 8
+wait 0.5
+press down
+wait 0.2
+press a
+wait 12
+shot s2
+until play 40
+give use:handcuffs
+wait 6
+until play 20
+give use:cigarettes
+wait 5
+until play 20
+press right
+wait 0.2
+press a
+until shoot 8
+wait 0.5
+press a
+wait 12
+shot s3
+until play 40
+give use:handcuffs
+wait 6
+until play 20
+give use:handsaw
+wait 5
+until play 20
+press right
+wait 0.2
+press a
+until shoot 8
+wait 0.5
+press down
+wait 0.2
+press a
+wait 12
+shot s4
+until play 40
+give use:handcuffs
+wait 6
+until play 20
+give use:inverter
+wait 5
+until play 20
+press right
+wait 0.2
+press a
+until shoot 8
+wait 0.5
+press a
+wait 12
+shot s5
+until play 40
+give use:handcuffs
+wait 6
+until play 20
+give use:burner_phone
+wait 5
+until play 20
+press right
+wait 0.2
+press a
+until shoot 8
+wait 0.5
+press down
+wait 0.2
+press a
+wait 12
+shot s6
+until play 40
+give use:handcuffs
+wait 6
+until play 20
+give use:beer
+wait 5
+until play 20
+press right
+wait 0.2
+press a
+until shoot 8
+wait 0.5
+press a
+wait 12
+shot s7
+until play 40
+give use:handcuffs
+wait 6
+until play 20
+give use:handsaw
+wait 5
+until play 20
+press right
+wait 0.2
+press a
+until shoot 8
+wait 0.5
+press down
+wait 0.2
+press a
+wait 12
+shot s8

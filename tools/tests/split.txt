@@ -1,0 +1,20 @@
+give set:dealerView=1
+wait 1.5
+press select
+until play 40
+give beer
+give handcuffs
+give magnifying_glass
+wait 2
+shot s1
+press right
+wait 0.3
+shot s2
+press up
+press a
+wait 3
+shot s3
+wait 3
+shot s4
+wait 3
+shot s5

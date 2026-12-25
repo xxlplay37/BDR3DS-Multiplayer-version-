@@ -1,0 +1,9 @@
+wait 1.5
+press select
+wait 10.4
+wait 0.6
+shot d1
+wait 0.6
+shot d2
+wait 0.6
+shot d3

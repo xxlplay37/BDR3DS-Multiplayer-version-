@@ -1,0 +1,9 @@
+speed 2
+wait 1.5
+press select
+wait 7.2
+shot 01_tray
+until play 40
+press l+r
+wait 15
+shot 02_place

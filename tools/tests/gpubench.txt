@@ -1,0 +1,6 @@
+wait 1.5
+press select
+until play 40
+give bench
+wait 76
+quit

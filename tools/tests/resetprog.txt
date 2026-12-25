@@ -1,0 +1,25 @@
+# OPTIONS: AUDIO/VIDEO without the preset monitors; RESET PROGRESS asks first, then clears the progress files
+give unlock
+until title 30
+wait 4.5
+press down
+wait 0.3
+press a
+wait 0.5
+shot r1_options
+press a
+wait 0.5
+shot r2_audio
+press b
+wait 0.4
+press down
+wait 0.2
+press down
+wait 0.3
+press a
+wait 0.4
+shot r3_armed
+press a
+wait 0.4
+shot r4_done
+quit

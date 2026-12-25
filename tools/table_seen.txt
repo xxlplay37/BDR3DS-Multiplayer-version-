@@ -1,0 +1,117 @@
+# The room's meshes some gameplay camera sees, from any seat (tools/godot/shot_mp.gd --ids).
+# and during the match's intro
+exterior environment main/exterior environment parent/environment backdrop
+exterior environment main/exterior environment parent/exterior ground
+interior environment main1/interior environment parent/beam wire holders
+interior environment main1/interior environment parent/buckets
+interior environment main1/interior environment parent/ceiling beams
+interior environment main1/interior environment parent/chair
+interior environment main1/interior environment parent/cloth prop
+interior environment main1/interior environment parent/device audio
+interior environment main1/interior environment parent/device audio/dots 1/audio line dot1
+interior environment main1/interior environment parent/device audio/dots 1/audio line dot2
+interior environment main1/interior environment parent/device audio/dots 1/audio line dot4
+interior environment main1/interior environment parent/device audio/dots 1/audio line dot5
+interior environment main1/interior environment parent/device audio/dots 1/audio line dot6
+interior environment main1/interior environment parent/device audio/dots 1/audio line dot8
+interior environment main1/interior environment parent/device audio/dots 1/audio line dot9
+interior environment main1/interior environment parent/device audio/dots 2/audio line dot1
+interior environment main1/interior environment parent/device audio/dots 2/audio line dot2
+interior environment main1/interior environment parent/device audio/dots 2/audio line dot3
+interior environment main1/interior environment parent/device audio/dots 2/audio line dot4
+interior environment main1/interior environment parent/device audio/dots 2/audio line dot5
+interior environment main1/interior environment parent/device audio/dots 2/audio line dot7
+interior environment main1/interior environment parent/device audio/dots 2/audio line dot8
+interior environment main1/interior environment parent/device audio/dots 2/audio line dot9
+interior environment main1/interior environment parent/device combinator
+interior environment main1/interior environment parent/device combinator/light combinator vertical/light combinator
+interior environment main1/interior environment parent/device combinator/light combinator vertical/light combinator2
+interior environment main1/interior environment parent/device combinator/light combinator vertical2/light combinator
+interior environment main1/interior environment parent/device combinator/light combinator vertical2/light combinator2
+interior environment main1/interior environment parent/device combinator/light combinator vertical3/light combinator
+interior environment main1/interior environment parent/device combinator/light combinator vertical3/light combinator2
+interior environment main1/interior environment parent/device combinator/light combinator vertical4/light combinator
+interior environment main1/interior environment parent/device combinator/light combinator vertical4/light combinator2
+interior environment main1/interior environment parent/device combinator/light combinator vertical5/light combinator
+interior environment main1/interior environment parent/device combinator/light combinator vertical5/light combinator2
+interior environment main1/interior environment parent/device combinator/light combinator vertical6/light combinator
+interior environment main1/interior environment parent/device combinator/light combinator vertical6/light combinator2
+interior environment main1/interior environment parent/device combinator/light combinator vertical7/light combinator
+interior environment main1/interior environment parent/device combinator/light combinator vertical7/light combinator2
+interior environment main1/interior environment parent/device combinator/light combinator vertical8/light combinator
+interior environment main1/interior environment parent/device combinator/light combinator vertical8/light combinator2
+interior environment main1/interior environment parent/device combinator/light combinator vertical9/light combinator
+interior environment main1/interior environment parent/device combinator/light combinator vertical9/light combinator2
+interior environment main1/interior environment parent/device voltmeter
+interior environment main1/interior environment parent/device voltmeter/arrow subparent/voltmeter arrow parent/arrow mesh
+interior environment main1/interior environment parent/estonia speaker
+interior environment main1/interior environment parent/fan parent
+interior environment main1/interior environment parent/fan parent/fan grille
+interior environment main1/interior environment parent/fan parent/fan spinner/fan spinner
+interior environment main1/interior environment parent/fan parent2/fan grille cap
+interior environment main1/interior environment parent/food can
+interior environment main1/interior environment parent/food can_001
+interior environment main1/interior environment parent/food can_002
+interior environment main1/interior environment parent/interior wall main2
+interior environment main1/interior environment parent/pen
+interior environment main1/interior environment parent/pipes
+interior environment main1/interior environment parent/plastic crate
+interior environment main1/interior environment parent/plastic crate_001
+interior environment main1/interior environment parent/plastic crate_002
+interior environment main1/interior environment parent/power supply cart
+interior environment main1/interior environment parent/power supply cart/power supply
+interior environment main1/interior environment parent/power supply cart/power supply/Node3D/blinker power supply
+interior environment main1/interior environment parent/power supply cart/power supply/Node3D/blinker power supply2
+interior environment main1/interior environment parent/power supply cart/power supply/Node3D/blinker power supply3
+interior environment main1/interior environment parent/power supply cart/power supply/Node3D/blinker power supply4
+interior environment main1/interior environment parent/power supply cart/power supply/Node3D/blinker power supply5
+interior environment main1/interior environment parent/props power supply
+interior environment main1/interior environment parent/radiators
+interior environment main1/interior environment parent/speaker tall
+interior environment main1/interior environment parent/sponge
+interior environment main1/interior environment parent/stool
+interior environment main1/interior environment parent/subwoofer
+interior environment main1/interior environment parent/subwoofer_001
+interior environment main1/interior environment parent/tabletop lower wood frame
+interior environment main1/interior environment parent/theater light top parent
+interior environment main1/interior environment parent/theater light top parent/theater right horizontal parent
+interior environment main1/interior environment parent/theater light top parent/theater right horizontal parent/theater light rotation parent
+interior environment main1/interior environment parent/theater light top parent/theater right horizontal parent/theater light rotation parent/theater light flaps
+interior environment main1/interior environment parent/theater light top parent_001
+interior environment main1/interior environment parent/theater light top parent_001/theater right horizontal parent_001
+interior environment main1/interior environment parent/theater light top parent_001/theater right horizontal parent_001/theater light rotation parent_001
+interior environment main1/interior environment parent/theater light top parent_001/theater right horizontal parent_001/theater light rotation parent_001/MeshInstance3D
+interior environment main1/interior environment parent/theater light top parent_001/theater right horizontal parent_001/theater light rotation parent_001/MeshInstance3D2
+interior environment main1/interior environment parent/theater light top parent_001/theater right horizontal parent_001/theater light rotation parent_001/theater light flaps_001
+interior environment main1/interior environment parent/wall shelf
+interior environment main1/interior environment parent/wall shelf/lintmakk parent
+interior environment main1/interior environment parent/wall shelf/lintmakk parent/lintmakk spinner left
+interior environment main1/interior environment parent/wall shelf/lintmakk parent/lintmakk spinner right
+interior environment main1/interior environment parent/wall shelf/vhs tapes parent
+interior environment main1/interior environment parent/wire health counter plugs
+interior environment main1/interior environment parent/wire ties
+interior environment main1/interior environment parent/wires
+interior environment main1/interior environment parent/wood pallet
+interior environment main1/interior environment parent/wooden pallet
+interior environment main1/skybox blocker
+interior environment main1/skybox blocker2
+tabletop blockout/health indicators parent/health indicator base4
+tabletop blockout/health indicators parent2/health indicator base4
+tabletop blockout/health indicators parent3/health indicator base4
+tabletop blockout/health indicators parent4/health indicator base4
+tabletop blockout/tabletop frame new/tabletop wood frame new1
+tabletop blockout/tabletop main parent_001/tabletop main padding2
+tabletop blockout/tabletop main parent_001/tabletop main padding2/health counter side metal base1
+tabletop blockout/tabletop main parent_001/tabletop main padding2/health counter side metal base2
+tabletop blockout/tabletop main parent_001/tabletop main padding2/health counter side metal base3
+tabletop blockout/tabletop main parent_001/tabletop main padding2/health counter side metal base4
+tabletop blockout/tabletop main parent_001/tabletop main padding2/tabletop item remover port covers parent/item remover port cover parent_socket_0/tabletop item remover port cover_socket_0_L
+tabletop blockout/tabletop main parent_001/tabletop main padding2/tabletop item remover port covers parent/item remover port cover parent_socket_0/tabletop item remover port cover_socket_0_R
+tabletop blockout/tabletop main parent_001/tabletop main padding2/tabletop item remover port covers parent/item remover port cover parent_socket_1/tabletop item remover port cover_socket_1_L
+tabletop blockout/tabletop main parent_001/tabletop main padding2/tabletop item remover port covers parent/item remover port cover parent_socket_1/tabletop item remover port cover_socket_1_R
+tabletop blockout/tabletop main parent_001/tabletop main padding2/tabletop item remover port covers parent/item remover port cover parent_socket_2/tabletop item remover port cover_socket_2_L
+tabletop blockout/tabletop main parent_001/tabletop main padding2/tabletop item remover port covers parent/item remover port cover parent_socket_2/tabletop item remover port cover_socket_2_R
+tabletop blockout/tabletop main parent_001/tabletop main padding2/tabletop item remover port covers parent/item remover port cover parent_socket_3/tabletop item remover port cover_socket_3_L
+tabletop blockout/tabletop main parent_001/tabletop main padding2/tabletop item remover port covers parent/item remover port cover parent_socket_3/tabletop item remover port cover_socket_3_R
+tabletop blockout/tabletop main parent_001/tabletop rotator frame_001
+wall gasket/Empty_001/wall gasket1

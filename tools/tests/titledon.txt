@@ -1,0 +1,6 @@
+until title 40
+wait 3
+shot t1
+press down
+wait 0.3
+shot t2

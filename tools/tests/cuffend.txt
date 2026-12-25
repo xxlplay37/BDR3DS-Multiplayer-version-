@@ -1,0 +1,25 @@
+# the dealer cuffed on the last shell: when the load ends his cuffs must come off, with no doubled hands
+wait 1.5
+press select
+until play 40
+givedealer magnifying_glass
+give cuffend
+wait 4
+shot c1_cuffed
+press right
+press a
+until shoot 8
+wait 0.5
+press a
+wait 2.5
+shot c2
+wait 1
+shot c3
+wait 1
+shot c4
+wait 3
+shot c5
+wait 6
+shot c6
+wait 8
+shot c7

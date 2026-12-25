@@ -1,0 +1,17 @@
+# adrenaline: the steal on the bottom screen (dealer has beer, cuffs, saw)
+wait 1.5
+press select
+until play 40
+give adrenaline
+givedealer beer
+givedealer handcuffs
+givedealer handsaw
+wait 1.5
+tap 15 105
+wait 0.6
+tap 15 105
+until steal 20
+wait 0.8
+shot 01_steal
+wait 1.5
+shot 02_steal_later

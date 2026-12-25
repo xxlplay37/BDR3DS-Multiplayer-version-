@@ -1,0 +1,38 @@
+# A tag such as v1.0.0 makes a release with both builders in it:  git tag v1.0.0 && git push origin v1.0.0
+# Started by hand (Actions, Run workflow), it only builds them, to download from the run's page.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: No game files in the repo
+        run: |
+          if git ls-files | grep -iE '\.(cia|3dsx|pck|cci|ogg|t3x|bsc)$|^buckshot|^game files'; then
+            echo "These must not be published." && exit 1
+          fi
+      - name: Linux
+        run: bash builder/linux/make-appimage.sh
+      - name: Windows
+        run: |
+          git archive --format=zip --prefix=BR3DS-Builder/ -o dist/BR3DS-Builder-Windows.zip HEAD \
+            BR3DS-Builder.bat README.md README.fr.md docs/br3ds-logo.png docs/screenshots tools meta builder ':!builder/bin/linux64' ':!builder/linux'
+      - name: The AppImage starts
+        run: ./dist/BR3DS-Builder-x86_64.AppImage --appimage-extract-and-run --help
+      - uses: actions/upload-artifact@v4
+        with:
+          name: builders
+          path: dist/*
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          (cd dist && sha256sum * > SHA256SUMS.txt)
+          gh release create "$GITHUB_REF_NAME" dist/* --title "BR3DS $GITHUB_REF_NAME" --generate-notes --notes "Bring your own game: the builder makes the CIA from your copy of Buckshot Roulette v2.2.0. [How to](https://github.com/$GITHUB_REPOSITORY#get-started)"

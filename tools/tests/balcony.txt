@@ -1,0 +1,22 @@
+wait 1.5
+tap 160 66
+until door 20
+press a
+wait 10.5
+until door 20
+press a
+wait 3
+until door 20
+wait 1
+shot base
+give set:shadows=0
+wait 0.5
+shot noshadow
+give set:shadows=1
+give set:lighting=0
+wait 0.5
+shot nolight
+give set:lighting=1
+give set:cullBackfaces=0
+wait 0.5
+shot nocull

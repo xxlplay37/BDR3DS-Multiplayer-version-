@@ -1,0 +1,32 @@
+# title -> bathroom -> lobby -> backroom -> waiver -> sign "DE" (stamped onto the form)
+wait 1.5
+shot 01_title
+tap 160 66
+until door 20
+shot 02_bathroom_door
+press a
+wait 2.5
+shot 03_lobby
+until door 20
+press a
+wait 4
+shot 04_backroom
+until waiver 30
+shot 05_waiver
+press a
+until machine 20
+wait 1.5
+shot 06_machine
+tap 203 68
+wait 0.4
+tap 222 68
+wait 0.4
+tap 244 78
+wait 0.5
+shot 07_stamp1
+wait 0.4
+shot 08_stamped
+wait 1
+shot 09_put_away
+wait 2
+shot 10_after

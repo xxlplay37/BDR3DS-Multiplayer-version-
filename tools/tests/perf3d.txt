@@ -1,0 +1,11 @@
+give set:antialias=1
+wait 1.5
+press select
+until play 40
+wait 6
+shot mono_aa
+wait 3
+give set:slider=1
+wait 4
+shot stereo_aa
+wait 3

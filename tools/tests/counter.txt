@@ -1,0 +1,10 @@
+wait 1.5
+press select
+until play 40
+give cigarettes
+wait 1.5
+press left
+wait 0.3
+press a
+wait 3.9
+shot c1

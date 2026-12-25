@@ -1,0 +1,6 @@
+wait 1.5
+press select
+until play 40
+wait 1
+shot t1
+quit

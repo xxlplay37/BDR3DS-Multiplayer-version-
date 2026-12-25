@@ -1,0 +1,4 @@
+until title 30
+wait 4.5
+shot l1
+quit

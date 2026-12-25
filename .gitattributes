@@ -1,0 +1,4 @@
+# scripts keep the line endings their system needs, whatever git is set to
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf

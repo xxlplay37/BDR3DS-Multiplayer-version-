@@ -1,0 +1,28 @@
+# quick start; beer (rack + shell eject + drop), adrenaline (brightness, music opens), handcuffs (dealer cuffed)
+wait 1.5
+press select
+until play 40
+give beer
+give adrenaline
+give handcuffs
+wait 1.5
+tap 15 105
+wait 0.6
+tap 15 105
+wait 4.6
+shot 01_beer_eject
+until play 20
+tap 75 70
+wait 0.6
+tap 75 70
+wait 3.9
+shot 02_adrenaline_peak
+wait 9
+until play 20
+tap 25 145
+wait 0.6
+tap 25 145
+wait 2.6
+shot 03_cuffs_enemy
+wait 1.3
+shot 04_cuffs_close

@@ -1,0 +1,26 @@
+wait 1.5
+press select
+until play 40
+wait 1
+speed 0.02
+give set:exposure=1.05
+give set:gainR=1
+give set:gainG=1
+give set:gainB=1.08
+wait 0.004
+shot k0
+give set:gainR=1
+give set:gainG=1.04
+give set:gainB=1.0
+wait 0.004
+shot k1
+give set:gainR=1
+give set:gainG=1.04
+give set:gainB=1.04
+wait 0.004
+shot k2
+give set:gainR=1
+give set:gainG=1.06
+give set:gainB=1.02
+wait 0.004
+shot k3

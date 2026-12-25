@@ -1,0 +1,17 @@
+wait 1.5
+press select
+until play 40
+give magnifying_glass
+wait 1.5
+shot m0
+press left
+wait 0.3
+press a
+wait 1.6
+shot m1
+wait 0.6
+shot m2
+wait 0.6
+shot m3
+wait 0.6
+shot m4

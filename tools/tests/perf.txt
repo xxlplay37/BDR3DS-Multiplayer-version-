@@ -1,0 +1,10 @@
+wait 1.5
+press select
+until play 40
+wait 6
+shot p0
+press right
+press a
+until shoot 5
+wait 2
+shot p1

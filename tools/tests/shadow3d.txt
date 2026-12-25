@@ -1,0 +1,8 @@
+wait 1.5
+press select
+until play 40
+wait 3
+shot mono
+give set:slider=1
+wait 2
+shot stereo

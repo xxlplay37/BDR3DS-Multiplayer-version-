@@ -1,0 +1,6 @@
+wait 1.5
+press a
+until door 30
+shot 01_start
+wait 1
+shot 02_start

@@ -1,0 +1,28 @@
+speed 3
+wait 1.5
+tap 160 66
+until door 20
+press a
+until door 20
+press a
+until waiver 30
+wait 1.5
+press a
+until machine 20
+wait 3
+tap 203 67
+wait 0.4
+tap 223 67
+wait 0.4
+tap 223 170
+wait 0.4
+shot 01_typed
+tap 237 92
+wait 0.35
+shot 02_stamp1
+wait 0.35
+shot 03_stamp2
+wait 0.5
+shot 04_stamped
+wait 1
+shot 05_put_away

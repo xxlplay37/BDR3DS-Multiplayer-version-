@@ -1,0 +1,43 @@
+wait 1.5
+press select
+until play 40
+givedealer inverter
+givedealer expired medicine
+wait 0.5
+press right
+press a
+until shoot 5
+press a
+wait 4.5
+shot d01
+wait 0.35
+shot d02
+wait 0.35
+shot d03
+wait 0.35
+shot d04
+wait 0.35
+shot d05
+wait 0.35
+shot d06
+wait 0.35
+shot d07
+wait 0.35
+shot d08
+wait 0.35
+shot d09
+wait 0.35
+shot d10
+wait 0.35
+shot d11
+wait 0.35
+shot d12
+wait 0.35
+shot d13
+wait 0.35
+shot d14
+wait 0.35
+shot d15
+wait 0.35
+shot d16
+wait 0.35

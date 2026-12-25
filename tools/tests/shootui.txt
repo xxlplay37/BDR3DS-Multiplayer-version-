@@ -1,0 +1,12 @@
+wait 1.5
+press select
+until play 40
+press right
+wait 0.3
+press a
+until shoot 8
+wait 1.2
+shot c1
+press down
+wait 0.4
+shot c2

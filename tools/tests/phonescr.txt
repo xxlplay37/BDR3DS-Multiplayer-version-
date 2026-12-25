@@ -1,0 +1,19 @@
+wait 1.5
+press select
+until play 40
+give burner_phone
+wait 1.5
+
+press left
+wait 0.3
+press a
+wait 1.2
+shot q1
+wait 0.8
+shot q2
+wait 1.5
+shot q3
+wait 2.5
+shot q4
+wait 0.8
+shot q5

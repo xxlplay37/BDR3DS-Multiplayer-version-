@@ -1,0 +1,7 @@
+wait 1.5
+press select
+until play 40
+wait 6
+give set:costDump=1
+wait 1
+shot table

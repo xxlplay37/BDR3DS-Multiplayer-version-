@@ -1,0 +1,21 @@
+# the intro with pills: look at them, NO (the bottle flickers again)
+wait 1.5
+give unlock
+wait 9
+press a
+wait 9.5
+shot b0
+press right
+wait 0.3
+press a
+wait 2.5
+shot c
+press a
+wait 3.2
+shot n1
+wait 0.15
+shot n2
+wait 0.15
+shot n3
+wait 0.15
+shot n4

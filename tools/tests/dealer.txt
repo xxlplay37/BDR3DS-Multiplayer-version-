@@ -1,0 +1,5 @@
+wait 1.5
+press select
+wait 2.3
+speed 0.02
+shot 01_dealer

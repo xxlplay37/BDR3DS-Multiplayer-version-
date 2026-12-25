@@ -1,0 +1,19 @@
+# the menu credits rise from below the screen over 70 s (show credits)
+wait 6
+press down
+wait 0.3
+press down
+wait 0.3
+press a
+wait 0.5
+shot c0
+wait 2
+shot c1
+wait 8
+shot c2
+wait 15
+shot c3
+wait 20
+shot c4
+wait 20
+shot c5

@@ -1,0 +1,29 @@
+wait 1.5
+press select
+until play 40
+give final
+wait 30
+until play 40
+give wire
+press left
+wait 0.3
+press a
+wait 8.5
+shot w01
+wait 0.35
+shot w02
+wait 0.35
+shot w03
+wait 0.35
+shot w04
+wait 0.35
+shot w05
+wait 0.35
+shot w06
+wait 0.35
+shot w07
+wait 0.35
+shot w08
+wait 0.35
+wait 2
+shot w09
